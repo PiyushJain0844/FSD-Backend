@@ -1,16 +1,16 @@
-// Program 1 : Create custom EventEmitter that trigger "greet" or "exit".
+// Program 1: Create a custom EventEmitter that triggers "greet" or "exit".
 
-const EventEmitter = require('events');
-class myEmitter extends EventEmitter {}
-const event = new myEmitter()
+import EventEmitter from 'events';
+class MyEmitter extends EventEmitter {}
+const event = new MyEmitter();
 
 event.on("greet", (name) => {
-    console.log(`Hello $(name)`);        // template literals `$()`
+    console.log(`Hello ${name}`);
 });
 
 event.on("exit", () => {
-    console.log("Exits my custom event emitter...");        
+    console.log("Exiting custom event emitter...");
 });
 
-event.emit("greet","cse25");
+event.emit("greet", "CSE25");
 event.emit("exit");
