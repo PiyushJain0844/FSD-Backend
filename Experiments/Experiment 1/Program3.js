@@ -1,4 +1,4 @@
-// Program 3 : Visualize the event loop using setTimeout, setImmediate, and process.nextTick
+// Program 3: Visualize the event loop using setTimeout, setImmediate, and process.nextTick.
 
 console.log("Start");
 
