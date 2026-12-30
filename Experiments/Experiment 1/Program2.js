@@ -1,6 +1,7 @@
-// Program 2 : Simulate DOM like event handling in Node.js using events
+// Program 2: Simulate DOM-like event handling in Node.js using events.
 
-const EventEmitter = require("events");
+import EventEmitter from 'events';
+
 class Button extends EventEmitter {
     click() {
         console.log("Button clicked");
@@ -13,7 +14,8 @@ class Button extends EventEmitter {
     }
 }
 
-const button = new Button();          // Object creation of button
+const button = new Button();
+
 button.on("click", () => {
     console.log("Click event handled");
 });
@@ -23,4 +25,4 @@ button.on("mouseover", () => {
 });
 
 button.click();
-button.mouseover(); 
+button.mouseover();
