@@ -1,4 +1,4 @@
-// Create a basic HTTP server using http.createServer(), Respond with “Hello World” and return headers + status code
+// Create a basic HTTP server using http.createServer(), respond with "Hello World" and return headers + status code
 
 import http from "http";
 
@@ -13,4 +13,4 @@ const server = http.createServer((req, res) => {
 
 server.listen(3000, () => {
     console.log("Server running at http://localhost:3000");
-}); 
+});
